@@ -34,23 +34,7 @@
 | 1 | 🏠 **Main Activity** | Layar utama aplikasi, akses input gambar, pustaka penyakit, dan ringkasan riwayat |
 | 2 | 📚 **Dialog Pustaka Penyakit** | Menampilkan informasi lengkap penyakit singkong |
 
----
 
-## 🖼️ Tangkapan Layar
-
-> Upload file screenshot aplikasimu ke repositori (misal `01-beranda.jpg`, `02-pustaka.jpg`, `03-riwayat.jpg`), lalu hapus tanda komentar `<!--` dan `-->` di bawah ini.
-
-<!--
-<table>
-  <tr>
-    <td><img src="01-beranda.jpg" width="240" alt="Beranda"></td>
-    <td><img src="02-pustaka.jpg" width="240" alt="Pustaka Penyakit"></td>
-    <td><img src="03-riwayat.jpg" width="240" alt="Riwayat"></td>
-  </tr>
-</table>
--->
-
----
 
 ## 🛠️ Teknologi yang Digunakan
 
