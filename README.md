@@ -115,7 +115,7 @@ CassavaCare/
 | 🏫 **Kelas** | 5A |
 | 🎓 **Universitas** | Universitas Muhammadiyah Kotabumi |
 | 📖 **Mata Kuliah** | Pemrograman Mobile |
-| 🔗 **GitHub** | https://github.com/IntanSyafitri3010/CassavaCare |
+| 🔗 **GitHub** | https://github.com/IntanSyafitri3010 |
 
 ---
 
