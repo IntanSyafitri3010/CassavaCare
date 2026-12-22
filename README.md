@@ -2,7 +2,7 @@
 
 # 🌿 CassavaCare
 
-**Aplikasi Android untuk membantu identifikasi dan informasi penyakit singkong, dilengkapi pustaka penyakit serta riwayat lokal menggunakan SQLite.**
+**Aplikasi Android untuk membantu identifikasi dan informasi penyakit daun singkong, dilengkapi pustaka penyakit serta riwayat lokal menggunakan SQLite.**
 
 
 </div>
