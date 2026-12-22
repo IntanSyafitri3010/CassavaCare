@@ -4,10 +4,6 @@
 
 **Aplikasi Android untuk membantu identifikasi dan informasi penyakit singkong, dilengkapi pustaka penyakit serta riwayat lokal menggunakan SQLite.**
 
-[https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white]
-[https://img.shields.io/badge/ANDROID-3DDC84?style=for-the-badge&logo=android&logoColor=white]
-[https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge&logo=sqlite&logoColor=white]
-[https://img.shields.io/badge/GRADLE-02303A?style=for-the-badge&logo=gradle&logoColor=white]
 
 </div>
 
