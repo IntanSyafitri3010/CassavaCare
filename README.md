@@ -111,11 +111,11 @@ CassavaCare/
 | | |
 | :--- | :--- |
 | 👤 **Nama** | Intan Syafitri |
-| 🆔 **NPM** | [2459201027] |
-| 🏫 **Kelas** | [5A] |
-| 🎓 **Universitas** | [Universitas Muhammadiyah Kotabumi] |
-| 📖 **Mata Kuliah** | [Pemrograman Mobile] |
-| 🔗 **GitHub** | [github.com/IntanSyafitri3010](https://github.com/IntanSyafitri3010) |
+| 🆔 **NPM** | 2459201027 |
+| 🏫 **Kelas** | 5A |
+| 🎓 **Universitas** | Universitas Muhammadiyah Kotabumi |
+| 📖 **Mata Kuliah** | Pemrograman Mobile |
+| 🔗 **GitHub** | https://github.com/IntanSyafitri3010/CassavaCare |
 
 ---
 
